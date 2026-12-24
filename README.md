@@ -53,31 +53,32 @@ PhishGuard/
 ### About Page
 ![About Page](screenshots/about.png)
 
+
 ## Installation and Setup
 
 1. Clone the repository:
 
-```bash
-git clone https://github.com/Mominaawan09/PhishGuard.git
-```
+   ```bash
+   git clone https://github.com/Mominaawan09/PhishGuard.git
+   ```
 
 2. Navigate to the project directory:
 
-```bash
-cd PhishGuard
-```
+   ```bash
+   cd PhishGuard
+   ```
 
 3. Install dependencies:
 
-```bash
-pip install -r requirements.txt
-```
+   ```bash
+   pip install -r requirements.txt
+   ```
 
 4. Run the application:
 
-```bash
-python app.py
-```
+   ```bash
+   python app.py
+   ```
 
 5. Open the local address displayed in your terminal in a web browser.
 
