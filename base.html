@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PhishGuard - {% block title %}{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <nav>
+    <a class="brand" href="{{ url_for('home') }}">&#128737; PhishGuard</a>
+    <div>
+      {% for name, label in [('home','Scanner'), ('history','History'), ('about','About')] %}
+      <a href="{{ url_for(name) }}" class="{{ 'active' if request.endpoint == name }}">{{ label }}</a>
+      {% endfor %}
+    </div>
+  </nav>
+  <main>{% block content %}{% endblock %}</main>
+  <footer>Educational tool. A low score does not guarantee that a website is safe.</footer>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

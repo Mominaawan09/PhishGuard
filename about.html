@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block title %}About{% endblock %}
+{% block content %}
+<h1>About Phishing</h1>
+<div class="card">
+  <h2>What is phishing?</h2>
+  <p>Phishing is a trick in which an attacker pretends to be a trusted organisation to steal passwords, money or personal data, often through a fake link.</p>
+</div>
+<div class="card">
+  <h2>How PhishGuard works</h2>
+  <p>It checks the URL for warning signs (IP address, '@', missing HTTPS, keywords, length, subdomains, hyphens, shorteners, punycode). Each sign adds points, up to 100.</p>
+  <p>0-29 Safe (low risk), 30-59 Suspicious, 60-100 High Risk.</p>
+  <p>It can be wrong in both directions: it does not check page content, domain age or blocklists.</p>
+</div>
+<div class="card">
+  <h2>Cryptography used</h2>
+  <ul>
+    <li><b>SHA-256:</b> a fingerprint of each scanned URL.</li>
+    <li><b>Feistel cipher:</b> encrypts URLs in the database (educational design).</li>
+    <li><b>RSA digital signature:</b> detects changes to a saved record.</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>Stay safe</h2>
+  <ul>
+    <li>Read the domain name carefully before signing in.</li>
+    <li>Do not trust a link only because it uses HTTPS.</li>
+    <li>Turn on two-factor authentication.</li>
+    <li>Never share OTPs or passwords.</li>
+    <li>Type your bank's address yourself instead of clicking a message.</li>
+  </ul>
+</div>
+{% endblock %}

@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}History{% endblock %}
+{% block content %}
+<h1>Scan History</h1>
+<div class="card scroll">
+  {% if scans %}
+  <table>
+    <thead><tr><th>URL</th><th>Date</th><th>Score</th><th>Result</th><th>SHA-256</th><th>Signature</th></tr></thead>
+    <tbody>
+      {% for s in scans %}
+      <tr>
+        <td class="url">{{ s['url'] }}</td>
+        <td>{{ s['scanned_at'] }}</td>
+        <td>{{ s['score'] }}</td>
+        <td><span class="badge {{ s['status'].lower().replace(' ', '-') }}">{{ s['status'] }}</span></td>
+        <td title="{{ s['url_hash'] }}">{{ s['url_hash'][:12] }}&hellip;</td>
+        <td><span class="badge {{ 'safe' if s['verified'] else 'high-risk' }}">{{ 'Verified' if s['verified'] else 'Tampered' }}</span></td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  {% else %}
+  <p>No scans yet.</p>
+  {% endif %}
+</div>
+{% endblock %}

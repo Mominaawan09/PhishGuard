@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block title %}Scanner{% endblock %}
+{% block content %}
+<section class="hero">
+  <h1>Check a link <span>before you click</span></h1>
+  <p>PhishGuard reads the text and structure of a URL. It never opens the website.</p>
+  <form id="scan-form">
+    <input id="url-input" type="text" placeholder="https://example.com" autocomplete="off" aria-label="URL">
+    <button type="submit">Scan</button>
+  </form>
+  <p id="error" class="error" hidden></p>
+</section>
+
+<section id="result" hidden>
+  <div class="grid">
+    <div class="card center">
+      <h2>Risk Score</h2>
+      <div id="gauge" class="gauge"><div><strong id="score">0</strong><small>/ 100</small></div></div>
+      <div id="status" class="badge"></div>
+    </div>
+    <div class="card">
+      <h2>Why this result?</h2>
+      <ul id="reasons"></ul>
+    </div>
+  </div>
+  <div class="card">
+    <h2>URL Analysis</h2>
+    <table><tbody id="analysis"></tbody></table>
+  </div>
+</section>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+{% endblock %}
