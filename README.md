@@ -39,8 +39,8 @@ PhishGuard/
 ├── static/
 └── screenshots/
     ├── home.png
-    ├── scan-result.png
-    └── history.png
+    ├── history.png
+    └── about.png
 ```
 ## Screenshots
 
