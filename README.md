@@ -36,8 +36,22 @@ PhishGuard/
 ├── requirements.txt
 ├── README.md
 ├── templates/
-└── static/
+├── static/
+└── screenshots/
+    ├── home.png
+    ├── scan-result.png
+    └── history.png
 ```
+## Screenshots
+
+### Home Page
+![Home Page](screenshots/home.png)
+
+### History Page
+![History Page](screenshots/history.png)
+
+### About Page
+![About Page](screenshots/about.png)
 
 ## Installation and Setup
 
