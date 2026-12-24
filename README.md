@@ -30,13 +30,26 @@ The system evaluates different URL features, calculates a risk score, and classi
 PhishGuard/
 │
 ├── app.py
+├── database.py
 ├── detector.py
 ├── crypto_utils.py
-├── database.py
 ├── requirements.txt
+├── Procfile
+├── .gitignore
 ├── README.md
+│
 ├── templates/
+│   ├── base.html
+│   ├── index.html
+│   ├── about.html
+│   └── history.html
+│
 ├── static/
+│   ├── css/
+│   │   └── style.css
+│   └── js/
+│       └── script.js
+│
 └── screenshots/
     ├── home.png
     ├── history.png
