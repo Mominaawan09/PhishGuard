@@ -58,7 +58,7 @@ PhishGuard/
 1. Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/Mominaawan09/PhishGuard.git
 ```
 
 2. Navigate to the project directory:
